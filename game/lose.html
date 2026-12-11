@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Oops! Game Over</h1>
+    <div id="r">Try Again</div><br>
+
+    <div id="a">Enter the correct number......!!!</div><br><br>
+    <div id="m">lives:0</div><br>
+    <input type="number">
+    <br>
+    <button id="reset">play again</button>
+
+    <script>
+        document.getElementById("reset").addEventListener("click", function () {
+            window.location.href = "./game.html";
+        });
+    </script>
+</body>
+</html>
